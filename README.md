@@ -19,7 +19,7 @@ This project implements a Python function `analyze_api_logs` that processes a li
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Naitik2302/Rival_Assignment
    cd rival-assignment
    ```
 2. No external dependencies are required for the core function.
@@ -73,3 +73,4 @@ python -m unittest discover tests
 ## Design Decisions
 
 See [DESIGN.md](DESIGN.md) for details on the chosen advanced features, trade-offs, and scalability considerations.
+
