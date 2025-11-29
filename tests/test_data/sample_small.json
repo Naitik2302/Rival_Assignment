@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2025-01-15T10:30:00Z",
+        "endpoint": "/api/users",
+        "method": "GET",
+        "response_time_ms": 245,
+        "status_code": 200,
+        "user_id": "user_123",
+        "request_size_bytes": 512,
+        "response_size_bytes": 2048
+    },
+    {
+        "timestamp": "2025-01-15T10:31:15Z",
+        "endpoint": "/api/payments",
+        "method": "POST",
+        "response_time_ms": 1450,
+        "status_code": 500,
+        "user_id": "user_456",
+        "request_size_bytes": 1024,
+        "response_size_bytes": 256
+    },
+    {
+        "timestamp": "2025-01-15T10:32:00Z",
+        "endpoint": "/api/users",
+        "method": "GET",
+        "response_time_ms": 1000000,
+        "status_code": 200,
+        "user_id": "user_123",
+        "request_size_bytes": 512,
+        "response_size_bytes": 2048
+    }
+]
